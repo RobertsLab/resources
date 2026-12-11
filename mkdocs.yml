@@ -122,6 +122,7 @@ nav:
 
    - 'Protocols':
      - Purchasing and Reimbursement: 'Purchasing-and-Reimbursement.md'
+     - SAFS Travel Policy: 'SAFS-Travel-Policy.md'
      - Data-Management: 'Data-Management.md'
      - Lab Protocols:
        - Bullet Blender: 'protocols/protocol-bullet_blender.md'
