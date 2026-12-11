@@ -149,12 +149,12 @@ Step 3) Secure transit and lodging following all [rules and regulations set fort
 
 Step 4) When travel is complete, submit required documentation via Treq
 
-If you need technical assistance you can email efast\@uw.edu.
+If you need technical assistance you can email fin-serviceteam2@uw.edu (formerly efast@uw.edu).
 
 
 ### Without TREQ
 
-Need to submit the request via eFAST@uw.edu.  They will need to copy Steven on this request so that you can provide your approval.  Here are the pertinent things that will be needed for a request example of mileage and ferry. Modify according to request.
+Need to submit the request via fin-serviceteam2@uw.edu (this replaced eFAST@uw.edu as of December 1, 2026).  They will need to copy Steven on this request so that you can provide your approval.  Here are the pertinent things that will be needed for a request example of mileage and ferry. Modify according to request.
  
 Name the SUBJECT of Request as:  Mileage and Ferry Reimbursement Request for NAME OF STUDENT.
  
