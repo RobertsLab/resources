@@ -1,37 +1,35 @@
-I enjoy having the opportunity to provide motivated undergraduate students with a chance to gain hands-on lab experience and get a better understanding of an array of approaches that can be used to study aquatic organisms. I feel this is an important component of your education. Depending on your status (i.e. intern, work-study, course credit, capstone etc.) there will likely be specific details that will need to be discussed, however all personnel need to agree to, and understand the following.
+# Undergraduate Contract
 
-If there are any issues (e.g. allergies) or assistance you might need/want that will help you succeed during your time in the lab, please record them on this page.
+The Roberts Lab is glad to give motivated undergraduate students hands-on research experience and a better understanding of the approaches used to study aquatic organisms. This is an important part of your education. Depending on your status (intern, work-study, course credit, capstone, etc.) there will be specific details to discuss with Steven, but everyone needs to understand and agree to the following.
 
-Signing this document acknowledges the following:
+If there is anything (e.g. allergies) or any assistance you might need that will help you succeed in the lab, note it in the form below or talk with Steven.
 
-1)  I have read through all components of [*Onboarding*](https://robertslab.github.io/resources/Onboarding/):
+## What you are agreeing to
 
-2)  I have completed all required [Lab Safety](https://robertslab.github.io/resources/Lab-Safety/) training and provided the required documents to Sam White.
+1.  I have read all components of [Onboarding](Onboarding.md).
 
-3)  Research supplies (and equipment) are purchased through my grants and are very expensive.
+2.  I have completed all required [Lab Safety](Lab-Safety.md) training and given the required documents to Sam White.
 
-4)  You need to commit to at a specified number of hours per week. Speak to Steven regarding this as it will vary depending on standing.
+3.  Research supplies and equipment are purchased with lab grants and are very expensive. I will use them carefully and ask before using anything I am unsure about.
 
-5)  Always, Always ask Steven or someone else if you have any questions or are unsure about something. You are here to learn and you should take the initiative to make the most of your time here.
+4.  I will commit to a specified number of hours per week. I will agree on this number with Steven, as it varies with standing.
 
-6)  You need to maintain an e-lab notebook / journal that is updated on a daily basis. The platform for this will be genefish.wordpress.com.
+5.  I will always ask Steven or another lab member if I have questions or am unsure about something. I am here to learn, and I will take the initiative to make the most of my time in the lab.
 
-7)  If you are expected (or tell someone you are) to be in lab, and for some reason cannot make it -let us know ASAP
+6.  I will keep an online lab notebook that is updated every day I work, following the [Lab Notebooks](Lab-Notebooks.md) guidelines (the current recommendation is Quarto).
 
-8)  Your schedule of when you will be in the lab needs to be maintained on the [lab calendar](https://calendar.google.com/calendar/embed?src=mrc305%40gmail.com&ctz=America%2FVancouver).
+7.  If I am expected in the lab (or have told someone I will be there) and cannot make it, I will let them know as soon as possible.
 
-9)  Make an effort to attend all lab meetings.
+8.  I will keep my lab schedule up to date on the [lab calendar](https://calendar.google.com/calendar/embed?src=mrc305%40gmail.com&ctz=America/Los_Angeles).
+
+9.  I will make an effort to attend all lab meetings (see [Lab Communication](Lab-Communication.md#lab-meetings)).
+
+## Sign the contract
+
+Sign by submitting the form below. Your submission is your signature; there is nothing to print. Also send Steven the email address you use for Google Calendar so you can be added to the lab calendar.
 
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf1-NHOKTN2piSBaTPRH5V9VJPufRoGhc0ue4CVCUpM7Sjqqg/viewform?embedded=true" width="640" height="336" frameborder="0" marginheight="0" marginwidth="0">
 
 Loading...
 
 </iframe>
-
-Name:`______________________________`
-
-Signature:`___________________________`
-
-Date:`___________________________`
-
-email used for Google Calendar: `_______________________________`

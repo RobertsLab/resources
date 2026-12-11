@@ -51,7 +51,7 @@ Make a quick list of everything you can log into for the lab, then work through 
 
 -   [ ] **Hand off active projects** to a named lab member (or to Steven), with a short written summary: status, what's next, where everything lives.
 -   [ ] **Manuscripts in progress:** confirm authorship, share the latest drafts and source files (figures, code, data), and agree on who carries each paper forward. See [Writing Scientific Manuscripts](Writing.md) and [Pubathon](Pubathon.md).
--   [ ] **Document the undocumented:** protocols, scripts, or "tricks" only you know go into the repo or [Protocols](Computing-Best-Practices.md) wiki.
+-   [ ] **Document the undocumented:** protocols, scripts, or "tricks" only you know go into the relevant repo or this handbook (e.g. [Lab Protocols](protocols/protocol-qPCR.md) pages or [Code Snippets](code_Snippets.md)).
 -   [ ] **Update [Project Management](Project-Management.md)** boards/issues to reflect reality.
 
 ## 6. Stay connected

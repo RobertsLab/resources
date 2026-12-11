@@ -7,9 +7,11 @@
 
 ## Lab Culture
 
-**Start here:** [Onboarding](Onboarding.md) — phased checklist for new members.
+**Start here:** [Onboarding](Onboarding.md) — phased checklist for new members. Leaving the lab? See [Offboarding](Offboarding.md).
 
 **Policies & agreements:** [Code of Conduct](Code-of-Conduct.md) · [Environment and Expectations](Environment-and-Expectations.md) · [Lab Safety](Lab-Safety.md) · [Undergraduate Contract](Undergraduate-contract.md)
+
+**Community and opportunities:** [Community Resources](Community-Resources.md) · [External Communication and Funding](External-Communication-and-Funding.md)
 
 **How we work:** [Lab Communication](Lab-Communication.md) · [Project Management](Project-Management.md) · [Lab Notebooks](Lab-Notebooks.md) · [Data Management](Data-Management.md)
 
