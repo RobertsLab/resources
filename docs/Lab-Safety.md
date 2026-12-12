@@ -80,4 +80,8 @@
 7. **Follow all lab safety protocols**. Wear appropriate PPE, be prepared for emergencies, and  follow safety and ethical guidelines.
 8. **Take care of equipment and instruments in the lab**. Many instruments are very expensive or difficult to repair. Ensure you know how to use an instrument and ask questions if you are unsure.
 9. **Avoid contamination** by cleaning areas before and after you conduct work in the lab and be mindful of where others are performing sensitive protocols.
-10. **Do your part to keep the lab running smoothly.** If you see that the lab needs some cleaning, picking up, or tips refilled please help! 
+10. **Do your part to keep the lab running smoothly.** If you see that the lab needs some cleaning, picking up, or tips refilled please help!
+
+---
+
+*Page owner: Sam White · Last reviewed: Review in progress (December 2026) · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*

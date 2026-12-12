@@ -1,0 +1,28 @@
+name: Annual handbook review
+
+# Opens the yearly handbook review issue each September 1 (before autumn quarter).
+# Can also be started by hand from the Actions tab.
+on:
+  schedule:
+    - cron: "17 16 1 9 *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  open-review-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Use the issue template's body (everything after its front matter)
+          awk 'n >= 2 { print } /^---$/ { n++ }' .github/ISSUE_TEMPLATE/annual-handbook-review.md > body.md
+          gh issue create \
+            --repo "${{ github.repository }}" \
+            --title "Annual handbook review $(date +%Y)" \
+            --body-file body.md

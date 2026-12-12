@@ -1,3 +1,6 @@
+# Lab Software
+
+This page lists software installed on each lab computer. **Raven** is the lab's main shared computer; the others are mostly tied to instruments. Lists may lag behind what is actually installed. If something is missing or out of date, [open a GitHub Issue](https://github.com/RobertsLab/resources/issues).
 
 ---
 
@@ -18,17 +21,7 @@ blast_dbs  blobtoolkit-v2.6.2  bowtie2-2.4.4-linux-x86_64  jellyfish-2.3.0  kall
 
 #### RStudio Server
 
-1. Activate Husky OnNet VPN service.
-
-2. Paste the following URL in your internet browser:
-
-    - `http://172.25.149.12:8787`
-
-    - If you receive a notice from your browser regarding "insecure connection", you may safely ignore this and proceed.
-
-3. Use login credentials provided by Steven or Sam.
-
-4. If you encounter any issues, please [create a new Issue](https://github.com/RobertsLab/resources/issues). Please post screenshots _and_ paste text of any error messages you encounter.
+See [RStudio Server on Raven](raven_RStudio-Server.md) for how to connect, and [Conda on Raven](raven_Conda.md) for managing software environments.
 
 ----
 

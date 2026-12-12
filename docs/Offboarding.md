@@ -77,3 +77,7 @@ Make a quick list of everything you can log into for the lab, then work through 
 ------------------------------------------------------------------------
 
 *Questions about what you may keep, what must stay, or how to transfer something? Ask Steven before your last day.* See also [Onboarding](Onboarding.md), [Data Management](Data-Management.md), and [Environment and Expectations](Environment-and-Expectations.md).
+
+---
+
+*Page owner: Steven Roberts · Last reviewed: December 2026 · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*

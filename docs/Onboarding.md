@@ -68,7 +68,7 @@ If you have trouble joining, email SAFS computing administrator Michael Parker (
 ### Graduate students
 
 -   [UW Graduate School](https://grad.uw.edu) — [GO-MAP](https://grad.uw.edu/equity-inclusion-and-diversity/go-map/), [GPSS](http://depts.washington.edu/gpss/)
--   [SAFS Graduate Program](https://fish.uw.edu/students/graduate-program/) — advising: Samantha Scherer ([iamsams\@uw.edu](mailto:iamsams@uw.edu){.email}); HR: Amy Fox ([amyfox\@uw.edu](mailto:amyfox@uw.edu){.email})
+-   [SAFS Graduate Program](https://fish.uw.edu/students/graduate-program/) — advising: Samantha Scherer ([iamsams\@uw.edu](mailto:iamsams@uw.edu){.email}); HR: Allie Correll-Buss
 -   [FINS](https://fish.uw.edu/students/graduate-program/fins-fisheries-interdisciplinary-network-of-students/) — listserv [safsgrads\@uw.edu](mailto:safsgrads@uw.edu){.email}: [join](http://mailman11.u.washington.edu/mailman/listinfo/safsgrads); Slack: [join](https://join.slack.com/t/safsgrads/shared_invite/zt-fq8maniu-e3JNso80fuqnLzrhdiyAzA)
 -   CoEnv grads listserv [environment_grads\@uw.edu](mailto:environment_grads@uw.edu){.email}: [join](http://mailman11.u.washington.edu/mailman/listinfo/environment_grads)
 
@@ -85,3 +85,7 @@ Travel and conference awards (CoEnv, Grad School, FINS, etc.) are summarized wit
 SAFS faculty governance (UW NetID): <https://uwnetid.sharepoint.com/sites/safs/facultygovernance>
 
 Under **Policies**, see salary recovery, teaching buyout, and teaching release. University-wide options include [A/B salary](https://ap.washington.edu/ahr/policies/compensation/retention-salary-adjustments/a-b-faculty-retention-salary-policy/) and [mobile phone reimbursement](https://www.washington.edu/admin/rules/policies/APS/55.01.html) (department policy may apply).
+
+---
+
+*Page owner: Steven Roberts · Last reviewed: December 2026 · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*

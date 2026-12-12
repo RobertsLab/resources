@@ -85,7 +85,7 @@ You're free to use your own computer for any computing task that you wish. Howev
 
 ### Local Computers
 
-Here is a table of computers we have in the lab that are available for use:
+Here is a table of computers we have in the lab that are available for use. **Raven is the lab's main shared computer** and the one most people use day to day, for interactive analysis and [RStudio Server](raven_RStudio-Server.md) (see also [Conda on Raven](raven_Conda.md)). The other machines are mostly tied to instruments or specific uses, listed under Primary Use.
 
 | Name        | Operating System                       | Location | CPU Cores                       | Memory          | Storage               | Primary Use                              | External Drives |
 |-------------|----------------------------------------|----------|---------------------------------|-----------------|-----------------------|------------------------------------------|-----------------|
@@ -94,7 +94,7 @@ Here is a table of computers we have in the lab that are available for use:
 | woodpecker  | Windows 7 Enterprise (64-bit)          | 209      | 16                              | 64GB            | 2TB                   | Bioanalyzer;NanoDrop;NanoPore;proteomics |                 |
 | swoose      | Ubuntu 16.04.1/Windows 10 Pro (64-bit) | 209      | 24                              | 72GB            | 1.5TB                 | Sam                                      | 8TB             |
 | swan        | Windows 7 Enterprise (64-bit)          | Brinnon  | 24                              | 72GB            | 500GB                 | titrator                                 |                 |
-| raven       | Ubuntu (18.04LTS)                      | 213      | 48                              | 256GB           | 1TB                   |                                          | 2 x 1TB         |
+| raven       | Ubuntu (18.04LTS)                      | 213      | 48                              | 256GB           | 1TB                   | Main shared lab computer; RStudio Server | 2 x 1TB         |
 
 
 A more detailed spreadsheet, including IP addresses is below (Google Sheet). You'll need to request access from Steven or Sam.
@@ -171,7 +171,7 @@ For Macs:
 
 ## Software
 
-To limit clutter on this page, we've assembled a list of software currently installed on each lab computer (including our Mox node):
+To limit clutter on this page, we've assembled a list of software currently installed on each lab computer:
 
 - [Lab Software](Lab-Software.md)
 
@@ -181,7 +181,7 @@ If you need/want any particular software installed that isn't on the list, pleas
 
 Reproducibility is of the utmost importance to your, and the Roberts Lab, success! This means that someone (ironically, usually yourself) should be able to look at your notebook and get the same results you did by executing the same commands with the same files you used.
 
-The easiest and most robust means that we've found to aid in this goal is through the use of a [Jupyter Notebook](http://jupyter.org/). A Jupyter Notebook serves as a substitute for your Terminal (i.e. the place where you normally run your commands) and documents all commands that you run in a given session.
+Our standard approach is to do analyses in [Quarto](https://quarto.org/) (`.qmd`) or R Markdown (`.Rmd`) documents in a GitHub repository. These keep code (R, bash, or Python chunks), output, and narrative together, so anyone can re-run the document top to bottom. Capture the software environment too (a container, `environment.yml`, or `renv.lock`). See [Computing Best Practices](Computing-Best-Practices.md) and [Data Management](Data-Management.md).
 
 
 
@@ -196,6 +196,8 @@ Please be sure to read the article linked below. It is a great starting point on
 ### Learning the Basics
 
 If you are new to using the command line (and/or other languages like R and Python), don't worry! We all were (and still are), so we know how you feel! The links below are lessons that take you through the basics - no prior experience needed!
+
+- [Roberts Lab Bash Tutorial](../bash-tutorial.html) and [Git & GitHub Tutorial](../github-tutorial.html) (self-paced, start here)
 
 - [Software Carpentry Introduction to The Shell (command line)](http://swcarpentry.github.io/shell-novice)
 

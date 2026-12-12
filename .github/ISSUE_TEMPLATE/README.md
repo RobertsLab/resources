@@ -48,3 +48,7 @@ The `config.yml` file:
 2. **Fill out all relevant sections**: The more information provided, the faster issues can be resolved
 3. **Check existing resources**: Reference the handbook and previous issues before submitting
 4. **Use appropriate urgency channels**: For urgent issues, also post in Slack
+
+### Annual Handbook Review
+**File**: `annual-handbook-review.md`  
+**Use for**: The yearly handbook review checklist. Opened automatically each September 1 by the `annual-handbook-review.yml` workflow; the workflow uses this template's checklist, so edit only this file to change it.

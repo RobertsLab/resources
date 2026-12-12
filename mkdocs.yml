@@ -80,6 +80,7 @@ nav:
        - Project Management: 'Project-Management.md'
        - Lab Notebooks: 'Lab-Notebooks.md'
        - Data Management: 'Data-Management.md'
+       - Keeping the Handbook Current: 'Handbook-Maintenance.md'
 
    - 'Guides':
      - Things You Should Know: 'tusk.md'

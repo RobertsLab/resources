@@ -22,7 +22,14 @@ The predominantly white and cis/het, amongst other factors, community at SAFS ma
 
 ### Research Methods
 
-A lot of our research involves computational analysis of large, novel datasets. You will need to be competent in computing skills including basics of bash and R. A common task you should be able to accomplish is installing and running Blast on your own computer. You should also be familiar with Jupyter Notebooks. We use GitHub extensively; you will use it to document code, data, and other project artifacts. Start with [Computing Hardware](Computing-Hardware.md) and [Computing Best Practices](Computing-Best-Practices.md).
+A lot of our research involves computational analysis of large, novel datasets. You will need to be competent in computing skills including the basics of bash and R. The lab's current toolset is:
+
+- **Git and GitHub** for code, data documentation, and project artifacts (all project repos live in the [RobertsLab organization](https://github.com/RobertsLab))
+- **Quarto** (or R Markdown) in **RStudio** or **VS Code** for documented, reproducible analyses and for your [lab notebook](Lab-Notebooks.md)
+- **Klone** (UW Hyak) for compute-heavy jobs, and **Raven** for interactive work (see the [Klone guides](klone_quick-start.md))
+- **AI coding assistants**, used according to [Agentic Coding Tools](Agentic-Coding-Tools.md), including the AI Use Indicator
+
+A common early task is running a BLAST search on Raven or Klone from a Quarto document that someone else could re-run. Start with [Computing Hardware](Computing-Hardware.md) and [Computing Best Practices](Computing-Best-Practices.md).
 
 **Lab notebooks** are required: document activity in real time, including benchwork, computation, reflections, questions, and monthly goals. See [Lab Notebooks](Lab-Notebooks.md) for platform, daily updates, and backups.
 
@@ -68,4 +75,6 @@ Undergraduates must review and sign the [Undergraduate Commitment Contract](Unde
 
 Postdocs should complete an Individual Development Plan (e.g. <https://myidp.sciencecareers.org/>) that should be reviewed and updated on a quarterly basis.
 
-------------------------------------------------------------------------
+---
+
+*Page owner: Steven Roberts · Last reviewed: December 2026 · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*

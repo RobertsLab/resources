@@ -13,7 +13,7 @@
 
 **Community and opportunities:** [Community Resources](Community-Resources.md) · [External Communication and Funding](External-Communication-and-Funding.md)
 
-**How we work:** [Lab Communication](Lab-Communication.md) · [Project Management](Project-Management.md) · [Lab Notebooks](Lab-Notebooks.md) · [Data Management](Data-Management.md)
+**How we work:** [Lab Communication](Lab-Communication.md) · [Project Management](Project-Management.md) · [Lab Notebooks](Lab-Notebooks.md) · [Data Management](Data-Management.md) · [Keeping the Handbook Current](Handbook-Maintenance.md)
 
 ## Guides
 
