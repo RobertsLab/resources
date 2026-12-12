@@ -171,7 +171,7 @@ For Macs:
 
 ## Software
 
-To limit clutter on this page, we've assembled a list of software currently installed on each lab computer (including our Mox node):
+To limit clutter on this page, we've assembled a list of software currently installed on each lab computer:
 
 - [Lab Software](Lab-Software.md)
 
@@ -181,7 +181,7 @@ If you need/want any particular software installed that isn't on the list, pleas
 
 Reproducibility is of the utmost importance to your, and the Roberts Lab, success! This means that someone (ironically, usually yourself) should be able to look at your notebook and get the same results you did by executing the same commands with the same files you used.
 
-The easiest and most robust means that we've found to aid in this goal is through the use of a [Jupyter Notebook](http://jupyter.org/). A Jupyter Notebook serves as a substitute for your Terminal (i.e. the place where you normally run your commands) and documents all commands that you run in a given session.
+Our standard approach is to do analyses in [Quarto](https://quarto.org/) (`.qmd`) or R Markdown (`.Rmd`) documents in a GitHub repository. These keep code (R, bash, or Python chunks), output, and narrative together, so anyone can re-run the document top to bottom. Capture the software environment too (a container, `environment.yml`, or `renv.lock`). See [Computing Best Practices](Computing-Best-Practices.md) and [Data Management](Data-Management.md).
 
 
 
@@ -196,6 +196,8 @@ Please be sure to read the article linked below. It is a great starting point on
 ### Learning the Basics
 
 If you are new to using the command line (and/or other languages like R and Python), don't worry! We all were (and still are), so we know how you feel! The links below are lessons that take you through the basics - no prior experience needed!
+
+- [Roberts Lab Bash Tutorial](../bash-tutorial.html) and [Git & GitHub Tutorial](../github-tutorial.html) (self-paced, start here)
 
 - [Software Carpentry Introduction to The Shell (command line)](http://swcarpentry.github.io/shell-novice)
 

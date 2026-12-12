@@ -92,8 +92,8 @@ related - getting a Personal Access token - https://d.pr/i/lS8UAr
 
 ## Courses
 
-- [FISH546 - Bioinformatics for Environmental Sciences](https://github.com/sr320/course-fish546-2021/wiki)
+- [FISH546 - Bioinformatics for Environmental Sciences (2026)](https://github.com/sr320/course-fish546-2026)
 
-- [FISH274 - Introduction to Data Analysis for Aquatic Sciences](https://sr320.github.io/course-fish274-2021/)
+- [FISH274 - Introduction to Data Analysis for Aquatic Sciences (2022)](https://github.com/sr320/course-fish274-2022)
 
 - [Data Carpentry for Biologists](https://datacarpentry.org/semester-biology/)
