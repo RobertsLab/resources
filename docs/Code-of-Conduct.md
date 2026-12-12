@@ -20,7 +20,7 @@ We do not tolerate harassment and/or discrimination of lab members in any form. 
 
 We expect members to follow these guidelines at any lab-related event.
 
-If you have experienced harassment, notice that someone else is being harassed, or have any other concerns, please contact Steven Roberts  (SAFS Graduate Program Coordinator and PI) or Amy Fox (SAFS Graduate Program Adviser) immediately.
+If you have experienced harassment, notice that someone else is being harassed, or have any other concerns, please contact Steven Roberts (SAFS Graduate Program Coordinator and PI) or Samantha Scherer (SAFS Graduate Program Adviser, [iamsams@uw.edu](mailto:iamsams@uw.edu)) immediately.
 
 ---
 
