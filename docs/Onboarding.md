@@ -85,3 +85,7 @@ Travel and conference awards (CoEnv, Grad School, FINS, etc.) are summarized wit
 SAFS faculty governance (UW NetID): <https://uwnetid.sharepoint.com/sites/safs/facultygovernance>
 
 Under **Policies**, see salary recovery, teaching buyout, and teaching release. University-wide options include [A/B salary](https://ap.washington.edu/ahr/policies/compensation/retention-salary-adjustments/a-b-faculty-retention-salary-policy/) and [mobile phone reimbursement](https://www.washington.edu/admin/rules/policies/APS/55.01.html) (department policy may apply).
+
+---
+
+*Page owner: Steven Roberts · Last reviewed: December 2026 · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*

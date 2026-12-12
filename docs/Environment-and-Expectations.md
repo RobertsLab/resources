@@ -75,4 +75,6 @@ Undergraduates must review and sign the [Undergraduate Commitment Contract](Unde
 
 Postdocs should complete an Individual Development Plan (e.g. <https://myidp.sciencecareers.org/>) that should be reviewed and updated on a quarterly basis.
 
-------------------------------------------------------------------------
+---
+
+*Page owner: Steven Roberts · Last reviewed: December 2026 · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*

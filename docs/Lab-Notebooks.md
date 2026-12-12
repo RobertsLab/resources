@@ -74,3 +74,7 @@ Notebooks from former lab members, kept for reference. Links may stop working if
 | Laura Spencer | [laurahspencer.github.io/LabNotebook](https://laurahspencer.github.io/LabNotebook/) |
 | Yaamini Venkataraman | [yaaminiv.github.io](https://yaaminiv.github.io/) |
 | Shelly Wanamaker | [shellywanamaker.github.io/notebook](https://shellywanamaker.github.io/notebook/) |
+
+---
+
+*Page owner: Steven Roberts · Last reviewed: December 2026 · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*
