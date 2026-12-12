@@ -873,6 +873,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Handbook-Maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keeping the Handbook Current
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1804,6 +1832,61 @@
     <span class="md-ellipsis">
       
         Creating a New Environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#using-an-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using an Environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adding-packages-later" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding Packages Later
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sharing-and-reproducing-an-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sharing and Reproducing an Environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cleaning-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cleaning Up
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting Help
       
     </span>
   </a>
@@ -2810,6 +2893,61 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#using-an-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using an Environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adding-packages-later" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding Packages Later
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sharing-and-reproducing-an-environment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sharing and Reproducing an Environment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cleaning-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cleaning Up
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting Help
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2836,10 +2974,18 @@
 
 
 <div><h1 id="usage-of-conda-on-raven">Usage of Conda on Raven</h1>
+<p>Conda manages software and its dependencies in isolated environments. On Raven, a shared Anaconda installation is available to everyone; you do not need to install your own.</p>
+<div class="admonition tip">
+<p class="admonition-title">Consider a container first</p>
+<p>For analyses you will also run on Klone, or that others need to reproduce exactly, a shared Apptainer container is often simpler than a conda environment. Shared lab containers on Raven are in <code>/home/shared/containers</code> (see <a href="../raven_RStudio-Server/">RStudio Server on Raven</a> and <a href="../klone_containers/">Klone containers</a>).</p>
+</div>
 <h2 id="best-practices">Best Practices</h2>
 <ul>
-<li><strong>Use Environments</strong>: Always create a new Conda environment for each project or analysis to avoid dependency conflicts.</li>
-<li><strong>Environment Naming</strong>: Use descriptive names for environments, such as <code>project_name_env</code>.</li>
+<li><strong>One environment per project or analysis</strong> to avoid dependency conflicts. Don't install packages into <code>base</code>.</li>
+<li><strong>Descriptive names</strong>, such as <code>projectname_env</code> or <code>oyster-rnaseq</code>.</li>
+<li><strong>Pin versions</strong> of the key tools you use in an analysis (e.g. <code>salmon=1.10.2</code>) so results can be reproduced.</li>
+<li><strong>Export your environment</strong> to a file in your project repo (see below) so others, and future you, can rebuild it.</li>
+<li><strong>Prefer the <code>conda-forge</code> and <code>bioconda</code> channels</strong> for bioinformatics software.</li>
 </ul>
 <h2 id="activating-conda">Activating Conda</h2>
 <p>To activate the base (default) environment, run:</p>
@@ -2847,10 +2993,45 @@
 </code></pre></div>
 <p>This should change your shell prompt to look like this (it'll have your username instead of <code>sam</code>):</p>
 <p><code>(base) sam@raven:</code></p>
+<p>To avoid typing this every login, you can add the same line to the end of your <code>~/.bashrc</code>.</p>
 <h2 id="creating-a-new-environment">Creating a New Environment</h2>
-<p>To create a new Conda environment, use the following command:</p>
-<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>create<span class="w"> </span>-n<span class="w"> </span>myenv_name<span class="w"> </span>conda_package_name1<span class="w"> </span>conda_package_name2
-</code></pre></div></div>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>create<span class="w"> </span>-n<span class="w"> </span>myenv_name<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>-c<span class="w"> </span>bioconda<span class="w"> </span>package_name1<span class="w"> </span>package_name2
+</code></pre></div>
+<p>For example, an environment for RNA-seq quantification with pinned versions:</p>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>create<span class="w"> </span>-n<span class="w"> </span>oyster-rnaseq<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>-c<span class="w"> </span>bioconda<span class="w"> </span>fastqc<span class="w"> </span>multiqc<span class="w"> </span><span class="nv">salmon</span><span class="o">=</span><span class="m">1</span>.10.2
+</code></pre></div>
+<h2 id="using-an-environment">Using an Environment</h2>
+<div class="highlight"><pre><span></span><code><span class="c1"># Activate it</span>
+conda<span class="w"> </span>activate<span class="w"> </span>myenv_name
+
+<span class="c1"># Confirm which environment and tools you are using</span>
+conda<span class="w"> </span>env<span class="w"> </span>list
+which<span class="w"> </span>salmon
+
+<span class="c1"># Leave it when you're done</span>
+conda<span class="w"> </span>deactivate
+</code></pre></div>
+<h2 id="adding-packages-later">Adding Packages Later</h2>
+<p>Activate the environment first, then install:</p>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>activate<span class="w"> </span>myenv_name
+conda<span class="w"> </span>install<span class="w"> </span>-c<span class="w"> </span>conda-forge<span class="w"> </span>-c<span class="w"> </span>bioconda<span class="w"> </span>package_name
+</code></pre></div>
+<p>Install everything you need in as few commands as possible; adding packages one at a time makes conda's dependency solving slower and more likely to fail.</p>
+<h2 id="sharing-and-reproducing-an-environment">Sharing and Reproducing an Environment</h2>
+<p>Export the environment to a YAML file and commit it to your project's GitHub repo (e.g. in <code>code/</code>):</p>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>env<span class="w"> </span><span class="nb">export</span><span class="w"> </span>--from-history<span class="w"> </span>-n<span class="w"> </span>myenv_name<span class="w"> </span>&gt;<span class="w"> </span>environment.yml
+</code></pre></div>
+<p><code>--from-history</code> lists only the packages you explicitly asked for, which keeps the file readable and lets it work across operating systems. Leave it off if you need an exact, fully pinned record of every package.</p>
+<p>Anyone (including you on another machine, such as Klone) can then rebuild the environment:</p>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>env<span class="w"> </span>create<span class="w"> </span>-f<span class="w"> </span>environment.yml
+</code></pre></div>
+<h2 id="cleaning-up">Cleaning Up</h2>
+<p>Environments can take a lot of disk space. Remove ones you no longer need, and clear cached package files:</p>
+<div class="highlight"><pre><span></span><code>conda<span class="w"> </span>env<span class="w"> </span>remove<span class="w"> </span>-n<span class="w"> </span>myenv_name
+conda<span class="w"> </span>clean<span class="w"> </span>--all
+</code></pre></div>
+<h2 id="getting-help">Getting Help</h2>
+<p>If something won't install or an environment breaks, <a href="https://github.com/RobertsLab/resources/issues">open a GitHub Issue</a> with the commands you ran and the full error message.</p></div>
 
 
 

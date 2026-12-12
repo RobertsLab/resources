@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#rsync" class="md-skip">
+        <a href="#transferring-files-to-and-from-klone" class="md-skip">
           Skip to content
         </a>
       
@@ -873,6 +873,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Handbook-Maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keeping the Handbook Current
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1529,6 +1557,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -1571,6 +1601,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -1591,22 +1623,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#transferring-data-tofrom-klone-hyak-with-rsync" class="md-nav__link">
+  <a href="#copy-a-file-to-klone" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Transferring data to/from Klone (Hyak) with rsync
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Transferring data to/from Klone (Hyak) with rsync">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#copy-files-to-klone" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Copy files to Klone:
+        Copy a file to Klone
       
     </span>
   </a>
@@ -1614,10 +1634,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#copy-entire-folder-to-klone-it-is-important-to-make-sure-there-is-no-at-the-end-of-the-remote-path" class="md-nav__link">
+  <a href="#copy-a-directory-to-klone" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Copy entire folder to Klone (it is important to make sure there is no / at the end of the remote path):
+        Copy a directory to Klone
       
     </span>
   </a>
@@ -1628,7 +1648,18 @@
   <a href="#copy-files-from-klone" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Copy files from Klone:
+        Copy files from Klone
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copy-only-some-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copy only some files
       
     </span>
   </a>
@@ -1639,9 +1670,59 @@
     </nav>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#moving-data-between-klone-and-gannet-or-owl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moving data between Klone and Gannet or Owl
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verifying-transfers-with-checksums" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verifying transfers with checksums
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#scp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#globus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Globus
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips
+      
+    </span>
+  </a>
   
 </li>
       
@@ -2798,6 +2879,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -2818,22 +2901,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#transferring-data-tofrom-klone-hyak-with-rsync" class="md-nav__link">
+  <a href="#copy-a-file-to-klone" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Transferring data to/from Klone (Hyak) with rsync
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Transferring data to/from Klone (Hyak) with rsync">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#copy-files-to-klone" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Copy files to Klone:
+        Copy a file to Klone
       
     </span>
   </a>
@@ -2841,10 +2912,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#copy-entire-folder-to-klone-it-is-important-to-make-sure-there-is-no-at-the-end-of-the-remote-path" class="md-nav__link">
+  <a href="#copy-a-directory-to-klone" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Copy entire folder to Klone (it is important to make sure there is no / at the end of the remote path):
+        Copy a directory to Klone
       
     </span>
   </a>
@@ -2855,7 +2926,18 @@
   <a href="#copy-files-from-klone" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Copy files from Klone:
+        Copy files from Klone
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#copy-only-some-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Copy only some files
       
     </span>
   </a>
@@ -2866,9 +2948,59 @@
     </nav>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#moving-data-between-klone-and-gannet-or-owl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Moving data between Klone and Gannet or Owl
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#verifying-transfers-with-checksums" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Verifying transfers with checksums
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#scp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        scp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#globus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Globus
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips
+      
+    </span>
+  </a>
   
 </li>
       
@@ -2897,21 +3029,84 @@
   
 
 
-  <h1>File Transfers</h1>
+<div><h1 id="transferring-files-to-and-from-klone">Transferring Files to and from Klone</h1>
+<p>This page covers moving data between your computer, Klone (UW Hyak), and the lab storage servers (Gannet and Owl). For where files should live on Klone, see <a href="../klone_Data-Storage-and-System-Organization/">Data Storage and System Organization</a>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Which tool should I use?</p>
+<ul>
+<li><strong><code>rsync</code></strong>: the lab's recommended tool for almost everything, from single files to whole directories. It can resume interrupted transfers and skips files that are already up to date.</li>
+<li><strong><code>scp</code></strong>: fine for a quick one-off copy of a small file.</li>
+<li><strong>Globus</strong>: for very large transfers (many hundreds of GB or more) or transfers from outside collaborators and sequencing facilities. See <a href="#globus">Globus</a> below.</li>
+</ul>
+</div>
+<p>Replace everything in <code>&lt;angle brackets&gt;</code> (including the brackets) with your own values. All commands below are run <strong>on your own computer</strong> unless noted otherwise. Off campus, you may need the <a href="https://uwconnect.uw.edu/it?id=kb_article_view&amp;sysparm_article=KB0034243">Husky OnNet VPN</a> to reach Gannet and Owl.</p>
+<h2 id="rsync"><code>rsync</code></h2>
+<p><code>rsync</code> copies files and directories from one location to another. It checks each file it transfers, and because it only sends what has changed, you can re-run the same command to resume a transfer that was interrupted. This matters for the large files we work with.</p>
+<p>The options used throughout this page:</p>
+<ul>
+<li><code>--archive</code> (<code>-a</code>): copy directories recursively and keep timestamps and permissions</li>
+<li><code>--verbose</code> (<code>-v</code>): list each file as it is copied</li>
+<li><code>--progress</code> (<code>-P</code> also adds resuming of partial files): show transfer progress</li>
+</ul>
+<h3 id="copy-a-file-to-klone">Copy a file to Klone</h3>
+<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>/path/on/your/computer/file.txt<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/directory/
+</code></pre></div>
+<h3 id="copy-a-directory-to-klone">Copy a directory to Klone</h3>
+<p>The <strong>trailing slash on the source</strong> controls what gets copied:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Copies the directory itself: creates .../&lt;UW_NetID&gt;/my-project on Klone</span>
+rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>/path/to/my-project<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/
 
-<div><h2 id="rsync"><code>rsync</code></h2>
-<h3 id="transferring-data-tofrom-klone-hyak-with-rsync">Transferring data to/from Klone (Hyak) with <code>rsync</code></h3>
-<p><code>rsync</code> is a file transfer program and is the recommended file transfer program for Roberts Lab member. It copies specified files/folders from one location to another. Importantly, it verifies data integrity after the files have been transferred. This feature is critical, due to the large file sizes we frequently work with.</p>
-<h4 id="copy-files-to-klone">Copy files to Klone:</h4>
-<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>/path/to/file/on/your/computer/file.txt<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/directory
+<span class="c1"># Copies only the directory's contents into the destination directory</span>
+rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>/path/to/my-project/<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/my-project/
 </code></pre></div>
-<h4 id="copy-entire-folder-to-klone-it-is-important-to-make-sure-there-is-no-at-the-end-of-the-remote-path">Copy entire folder to Klone (it is important to make sure there is <em>no</em> <code>/</code> at the end of the remote path):</h4>
-<p>Navigate to the directory immediately above the one which you are interested in copying and then run the following command):</p>
-<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>--relative<span class="w"> </span>./directory<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/directory
+<p>If you are unsure, add <code>--dry-run</code> to see what would be copied without copying anything.</p>
+<h3 id="copy-files-from-klone">Copy files from Klone</h3>
+<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/file.txt<span class="w"> </span>/path/to/local/directory/
 </code></pre></div>
-<h4 id="copy-files-from-klone">Copy files from Klone:</h4>
-<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/file.txt<span class="w"> </span>/path/to/local/directory
-</code></pre></div></div>
+<h3 id="copy-only-some-files">Copy only some files</h3>
+<p>Use <code>--include</code>/<code>--exclude</code> patterns, for example to pull back only the outputs you need and skip large intermediate files:</p>
+<div class="highlight"><pre><span></span><code>rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--include<span class="o">=</span><span class="s1">'*/'</span><span class="w"> </span>--include<span class="o">=</span><span class="s1">'*.html'</span><span class="w"> </span>--include<span class="o">=</span><span class="s1">'*.csv'</span><span class="w"> </span>--exclude<span class="o">=</span><span class="s1">'*'</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/my-analysis/<span class="w"> </span>./my-analysis/
+</code></pre></div>
+<h2 id="moving-data-between-klone-and-gannet-or-owl">Moving data between Klone and Gannet or Owl</h2>
+<p>Raw sequencing data lives on Owl (<code>/volume1/web/nightingales/</code>) and your working and output files belong in your Gannet folder (<code>/volume2/web/&lt;your_folder&gt;</code>); see <a href="../Data-Management/">Data Management</a>. The commands below are run <strong>on a Klone login node</strong> to pull data in or push results back. You need an account on Owl or Gannet (ask Sam or Steven); if a connection is refused, <a href="https://github.com/RobertsLab/resources/issues">open a GitHub Issue</a> and Sam can check your settings.</p>
+<p>Pull raw reads from Owl to Klone:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Run on Klone</span>
+rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>&lt;owl_username&gt;@owl.fish.washington.edu:/volume1/web/nightingales/&lt;species_directory&gt;/*.fastq.gz<span class="w"> </span>/gscratch/scrubbed/&lt;UW_NetID&gt;/raw-reads/
+</code></pre></div>
+<p>Push results from Klone to your Gannet folder:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Run on Klone</span>
+rsync<span class="w"> </span>--archive<span class="w"> </span>--progress<span class="w"> </span>--verbose<span class="w"> </span>/gscratch/scrubbed/&lt;UW_NetID&gt;/my-analysis/<span class="w"> </span>&lt;gannet_username&gt;@gannet.fish.washington.edu:/volume2/web/&lt;your_folder&gt;/my-analysis/
+</code></pre></div>
+<p>Raw data in <code>nightingales</code> is also served over the web, so for a few files you can download directly on Klone, e.g. <code>wget https://owl.fish.washington.edu/nightingales/&lt;species_directory&gt;/&lt;file&gt;.fastq.gz</code>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Remember to move results off scrubbed</p>
+<p>Files in <code>/gscratch/scrubbed/</code> are deleted after a period without access. Copy anything you need to keep to Gannet (and commit code and small outputs to GitHub) when an analysis is done.</p>
+</div>
+<h2 id="verifying-transfers-with-checksums">Verifying transfers with checksums</h2>
+<p>For raw data and anything you will delete from its original location, compare MD5 checksums on both ends:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># On the source machine</span>
+md5sum<span class="w"> </span>*.fastq.gz<span class="w"> </span>&gt;<span class="w"> </span>checksums.md5
+
+<span class="c1"># Copy checksums.md5 along with the files, then on the destination:</span>
+md5sum<span class="w"> </span>--check<span class="w"> </span>checksums.md5
+</code></pre></div>
+<p>Every file should report <code>OK</code>. (On macOS, use <code>md5 -r</code> instead of <code>md5sum</code> to generate checksums.) See the NGS section of <a href="../Data-Management/">Data Management</a> for how the lab records checksums for sequencing data.</p>
+<h2 id="scp"><code>scp</code></h2>
+<p>For a single small file, <code>scp</code> works too:</p>
+<div class="highlight"><pre><span></span><code>scp<span class="w"> </span>/path/on/your/computer/file.txt<span class="w"> </span>&lt;UW_NetID&gt;@klone.hyak.uw.edu:/gscratch/scrubbed/&lt;UW_NetID&gt;/
+</code></pre></div>
+<p>Unlike <code>rsync</code>, <code>scp</code> cannot resume an interrupted transfer, so use <code>rsync</code> for anything large.</p>
+<h2 id="globus">Globus</h2>
+<p><a href="https://www.globus.org/">Globus</a> is a web-based service for large, reliable transfers, and is often how sequencing facilities and collaborators share data. Log in at <a href="https://app.globus.org/">app.globus.org</a> with your UW NetID. For how to reach Klone storage through Globus, follow the current <a href="https://hyak.uw.edu/docs/">Hyak documentation</a>, since setup details change. The older Mox-era setup using Globus Connect Personal is in <a href="../code_Snippets/#transfer-files-tofrom-mox-using-globus-connect-personal">Code Snippets</a> for reference.</p>
+<h2 id="tips">Tips</h2>
+<ul>
+<li><strong>Run long transfers inside <code>tmux</code> or <code>screen</code></strong> so they keep going if your connection drops, and re-run the same <code>rsync</code> command to resume if it stops.</li>
+<li><strong>Transfer a few large files, not many tiny ones.</strong> Bundle directories of many small files first (<code>tar -czf results.tar.gz results/</code>).</li>
+<li><strong>Don't put large data files in Git.</strong> Store them on Gannet or Owl and link to them from your repo.</li>
+<li>If a transfer fails with a permissions or login error, <a href="https://github.com/RobertsLab/resources/issues">open a GitHub Issue</a> with the command you ran and the full error message.</li>
+</ul></div>
 
 
 

@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#shell" class="md-skip">
+        <a href="#bioinformatics-basics" class="md-skip">
           Skip to content
         </a>
       
@@ -860,6 +860,34 @@
     
   
     Data Management
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Handbook-Maintenance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Keeping the Handbook Current
   
 
     
@@ -2535,6 +2563,8 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
       
         <label class="md-nav__link md-nav__link--active" for="__toc">
           
@@ -2577,6 +2607,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -2585,10 +2617,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#shell" class="md-nav__link">
+  <a href="#1-where-to-work" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Shell
+        1. Where to work
       
     </span>
   </a>
@@ -2596,10 +2628,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sequence-alignment-blast" class="md-nav__link">
+  <a href="#2-the-shell" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sequence Alignment - BLAST
+        2. The shell
       
     </span>
   </a>
@@ -2607,10 +2639,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fastqc" class="md-nav__link">
+  <a href="#3-know-your-file-formats" class="md-nav__link">
     <span class="md-ellipsis">
       
-        FastQC
+        3. Know your file formats
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-first-steps-with-new-sequencing-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. First steps with new sequencing data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-sequence-similarity-blast" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Sequence similarity: BLAST
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-video-walkthroughs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Video walkthroughs
       
     </span>
   </a>
@@ -2762,6 +2827,8 @@
   
   
   
+    
+  
   
     <label class="md-nav__title" for="__toc">
       <span class="md-nav__icon md-icon"></span>
@@ -2770,10 +2837,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#shell" class="md-nav__link">
+  <a href="#1-where-to-work" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Shell
+        1. Where to work
       
     </span>
   </a>
@@ -2781,10 +2848,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sequence-alignment-blast" class="md-nav__link">
+  <a href="#2-the-shell" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sequence Alignment - BLAST
+        2. The shell
       
     </span>
   </a>
@@ -2792,10 +2859,43 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fastqc" class="md-nav__link">
+  <a href="#3-know-your-file-formats" class="md-nav__link">
     <span class="md-ellipsis">
       
-        FastQC
+        3. Know your file formats
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-first-steps-with-new-sequencing-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. First steps with new sequencing data
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-sequence-similarity-blast" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Sequence similarity: BLAST
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-video-walkthroughs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Video walkthroughs
       
     </span>
   </a>
@@ -2827,21 +2927,85 @@
   
 
 
-  <h1>Basics</h1>
-
-<div><p>A suite of <em>core</em> fundamental Bioinformatic workflows.</p>
-<h2 id="shell">Shell</h2>
+<div><h1 id="bioinformatics-basics">Bioinformatics Basics</h1>
+<p>The core skills and first steps shared by nearly every sequencing project in the lab. Work through this page before moving on to a specific workflow (<a href="../bio-Gene-expression/">Gene Expression</a>, <a href="../bio_DNA-methylation/">DNA Methylation</a>, <a href="../bio_Transcriptome-assembly/">Transcriptome Assembly</a>, or <a href="../bio-Annotation/">Annotation</a>).</p>
+<h2 id="1-where-to-work">1. Where to work</h2>
 <ul>
-<li><a href="../bash-tutorial.html"><strong>Roberts Lab Bash Tutorial</strong></a> — a self-paced, hands-on walkthrough of the Unix shell (navigating the file system, creating files, wildcards, redirection, and pipes). Start here if the command line is new to you.</li>
-<li><a href="http://swcarpentry.github.io/shell-novice/01-intro/">Introducing the Shell</a></li>
-<li><a href="https://datacarpentry.org/shell-genomics/">Introduction to the Command Line for Genomics</a></li>
+<li><strong>Your project repository</strong>: every analysis lives in a GitHub repo under <a href="https://github.com/RobertsLab">RobertsLab</a>, organized as in <a href="../Computing-Best-Practices/">Computing Best Practices</a> (<code>code/</code>, <code>data/</code>, <code>outputs/</code>, each with a <code>README.md</code>).</li>
+<li><strong>Quarto or R Markdown documents</strong> in <code>code/</code>, numbered in the order they run (e.g. <code>01-fastqc.qmd</code>, <code>02-trimming.qmd</code>). Bash commands go in <code>bash</code> chunks, so the commands and their output are documented together.</li>
+<li><strong>Compute</strong>: small jobs and interactive work on Raven (<a href="../raven_RStudio-Server/">RStudio Server</a>); anything large on Klone (<a href="../klone_quick-start/">Quick Start</a>, <a href="../klone_Running-a-Job/">Running a Job</a>). Use the lab's <a href="../klone_containers/">containers</a> or a <a href="../raven_Conda/">conda environment</a> so your software versions are recorded.</li>
+<li><strong>Data</strong>: raw reads stay on Owl (<code>nightingales</code>) and are never edited. Large outputs go to Gannet, not GitHub. See <a href="../Data-Management/">Data Management</a> and <a href="../klone_File-Transfers/">File Transfers</a>.</li>
 </ul>
-<h2 id="sequence-alignment-blast">Sequence Alignment - BLAST</h2>
-<p>Tutorial from FISH546 - starting from a fasta and downloading blast.</p>
+<h2 id="2-the-shell">2. The shell</h2>
+<p>Almost every bioinformatics tool is run from the command line.</p>
+<ul>
+<li><a href="../bash-tutorial.html"><strong>Roberts Lab Bash Tutorial</strong></a>: a self-paced, hands-on walkthrough of the Unix shell (navigating the file system, creating files, wildcards, redirection, and pipes). Start here if the command line is new to you.</li>
+<li><a href="http://swcarpentry.github.io/shell-novice/01-intro/">Introducing the Shell</a> (Software Carpentry)</li>
+<li><a href="https://datacarpentry.org/shell-genomics/">Introduction to the Command Line for Genomics</a> (Data Carpentry)</li>
+</ul>
+<p>Commands worth knowing well for sequence files: <code>head</code>, <code>less</code>, <code>wc -l</code>, <code>grep</code>, <code>cut</code>, <code>sort</code>, <code>uniq</code>, <code>zcat</code> (for <code>.gz</code> files), and loops (<code>for file in *.fastq.gz; do ...; done</code>).</p>
+<h2 id="3-know-your-file-formats">3. Know your file formats</h2>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>What it holds</th>
+<th>Quick look</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FASTA (<code>.fa</code>, <code>.fasta</code>)</td>
+<td>Sequences (genomes, transcripts, proteins)</td>
+<td><code>grep -c "&gt;" file.fasta</code> counts sequences</td>
+</tr>
+<tr>
+<td>FASTQ (<code>.fastq.gz</code>)</td>
+<td>Sequencing reads with per-base quality scores; 4 lines per read</td>
+<td><code>echo $(( $(zcat file.fastq.gz | wc -l) / 4 ))</code> counts reads</td>
+</tr>
+<tr>
+<td>GFF/GTF (<code>.gff3</code>, <code>.gtf</code>)</td>
+<td>Genome feature annotations (genes, exons)</td>
+<td><code>cut -f3 file.gff3 | sort | uniq -c</code> counts feature types</td>
+</tr>
+<tr>
+<td>SAM/BAM (<code>.sam</code>, <code>.bam</code>)</td>
+<td>Reads aligned to a reference</td>
+<td><code>samtools flagstat file.bam</code> summarizes alignments</td>
+</tr>
+<tr>
+<td>BED (<code>.bed</code>)</td>
+<td>Genomic intervals</td>
+<td><code>head file.bed</code></td>
+</tr>
+</tbody>
+</table>
+<p>Lab genomes, transcriptomes, and annotation files are listed in <a href="../Genomic-Resources/">Genomic Resources</a>.</p>
+<h2 id="4-first-steps-with-new-sequencing-data">4. First steps with new sequencing data</h2>
+<p>These steps are the same at the start of most projects.</p>
+<ol>
+<li><strong>Verify the download.</strong> Compare MD5 checksums against those from the sequencing facility before doing anything else (see <a href="../klone_File-Transfers/#verifying-transfers-with-checksums">File Transfers</a> and the NGS plan in <a href="../Data-Management/">Data Management</a>).</li>
+<li>
+<p><strong>Check read quality</strong> with <a href="https://www.bioinformatics.babraham.ac.uk/projects/fastqc/">FastQC</a> on every file, then combine the reports with <a href="https://multiqc.info/">MultiQC</a> so you can compare samples side by side. Look for low-quality samples, adapter content, and outliers.</p>
+<div class="highlight"><pre><span></span><code>fastqc<span class="w"> </span>--threads<span class="w"> </span><span class="m">8</span><span class="w"> </span>--outdir<span class="w"> </span>../outputs/01-fastqc/<span class="w"> </span>../data/raw/*.fastq.gz
+multiqc<span class="w"> </span>../outputs/01-fastqc/<span class="w"> </span>--outdir<span class="w"> </span>../outputs/01-fastqc/
+</code></pre></div>
+</li>
+<li>
+<p><strong>Trim if needed</strong> (adapters and low-quality bases), for example with <a href="https://github.com/OpenGene/fastp">fastp</a>, then re-run FastQC/MultiQC on the trimmed reads to confirm the result. Whether trimming is necessary depends on the downstream tool; see the workflow pages.</p>
+</li>
+<li><strong>Record what you did</strong> in your Quarto document and lab notebook: tool versions, parameters, and a short interpretation of the QC results.</li>
+</ol>
+<p>From here, move on to the workflow for your data type: <a href="../bio-Gene-expression/">Gene Expression</a>, <a href="../bio_DNA-methylation/">DNA Methylation</a>, or <a href="../bio_Transcriptome-assembly/">Transcriptome Assembly</a>.</p>
+<h2 id="5-sequence-similarity-blast">5. Sequence similarity: BLAST</h2>
+<p>BLAST is one of the most common tasks in the lab, used for annotation and for identifying unknown sequences. Shared BLAST databases are on Raven in <code>/home/shared/blast_dbs</code> (see <a href="../Lab-Software/">Lab Software</a>); for annotation workflows built on BLAST, see <a href="../bio-Annotation/">Annotation</a> and the <a href="https://robertslab.github.io/tusk/modules/04-blast.html">TUSK BLAST module</a>.</p>
+<h2 id="6-video-walkthroughs">6. Video walkthroughs</h2>
+<p>Recorded tutorials from FISH546. Some details (tool versions, servers, and Jupyter rather than Quarto) are dated, but the concepts still apply.</p>
+<p><strong>BLAST: starting from a FASTA and downloading BLAST</strong></p>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/i2RcnuT5DRY?start=605" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-<h2 id="fastqc">FastQC</h2>
-<p>Tutorial from FISH546 - running FastQC from Jupyter.</p>
+<p><strong>Running FastQC</strong></p>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/5LYnq84Pjzk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 
