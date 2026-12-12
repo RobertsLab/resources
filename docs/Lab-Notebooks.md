@@ -26,24 +26,51 @@ You may be asked to show that your backup works. GitHub-based notebooks are also
 
 ## Member notebooks
 
-Directory of current and past notebooks (may be out of date — [open an issue](https://github.com/RobertsLab/resources/issues/new) to add or update a link).
+The live directory, showing each person's latest post, is on the lab website: [Lab Notebooks](https://faculty.washington.edu/sr320/notebooks.html). That page is the source of truth. To add or change a notebook, ask Steven, and update the tables below to match.
+
+### Current members
 
 | Person | Notebook | Activity |
 | --- | --- | --- |
-| Steven Roberts | [sr320.github.io](https://sr320.github.io/tumbling-oysters/) | ![GitHub last commit](https://img.shields.io/github/last-commit/sr320/tumbling-oysters) |
-| Sam White | [robertslab.github.io](https://robertslab.github.io/sams-notebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/RobertsLab/sams-notebook) |
-| Matt George | [mattgeorgephd.github.io](https://mattgeorgephd.github.io/notebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/mattgeorgephd/mattgeorgephd.github.io) |
-| Aspen Coyle | [aspencoyle.github.io](https://aspencoyle.github.io) | ![GitHub last commit](https://img.shields.io/github/last-commit/aspencoyle/aspencoyle.github.io) |
-| Olivia Cattau | [ocattau.github.io](https://ocattau.github.io/notebook-2/) | ![GitHub last commit](https://img.shields.io/github/last-commit/ocattau/notebook-2) |
-| Delaney Lawson | [drlawson.github.io](https://drlawson.github.io) | ![GitHub last commit](https://img.shields.io/github/last-commit/drlawson/drlawson.github.io) |
-| Ariana Huffmyer | [ahuffmyer.github.io](https://ahuffmyer.github.io/notebook.html) | ![GitHub last commit](https://img.shields.io/github/last-commit/ahuffmyer/ahuffmyer.github.io/main) |
-| Chris Mantegna | [chrismantegna.github.io](https://chrismantegna.github.io/labnotebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/ChrisMantegna/labnotebook) |
-| Zach Bengtsson | [zbengt.github.io](https://zbengt.github.io/notebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/zbengt/zbengt.github.io) |
-| Celeste Valdivia | [valeste.github.io](https://valeste.github.io/tough-tunicates/) | ![GitHub last commit](https://img.shields.io/github/last-commit/valeste/tough-tunicates) |
-| Larken Root | [larkenr.github.io](https://larkenr.github.io/labnotebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/larkenr/labnotebook) |
-| Laura Spencer | [laurahspencer.github.io](https://laurahspencer.github.io/LabNotebook/) | [![GitHub followers](https://img.shields.io/github/followers/laurahspencer.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/laurahspencer) |
-| Yaamini Venkataraman | [yaaminiv.github.io](https://yaaminiv.github.io/) | [![GitHub followers](https://img.shields.io/github/followers/yaaminiv.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/yaaminiv) |
-| Grace Crandall | [grace-ac.github.io](https://grace-ac.github.io/) | [![GitHub followers](https://img.shields.io/github/followers/grace-ac.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/grace-ac) |
-| Shelly Wanamaker | [shellywanamaker.github.io/notebook](https://shellywanamaker.github.io/notebook/) | [![GitHub followers](https://img.shields.io/github/followers/shellywanamaker.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/shellywanamaker) |
-| Kathleen Durkin | [shedurkin.github.io](https://shedurkin.github.io/Roberts-LabNotebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/shedurkin/Roberts-LabNotebook) |
+| Sam White | [robertslab.github.io/sams-notebook](https://robertslab.github.io/sams-notebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/RobertsLab/sams-notebook) |
+| Steven Roberts | [sr320.github.io/tumbling-oysters](https://sr320.github.io/tumbling-oysters/) | ![GitHub last commit](https://img.shields.io/github/last-commit/sr320/tumbling-oysters) |
+| Chris Mantegna | [chrismantegna.github.io/labnotebook/weeklyupdates.html](https://chrismantegna.github.io/labnotebook/weeklyupdates.html) | ![GitHub last commit](https://img.shields.io/github/last-commit/ChrisMantegna/labnotebook) |
+| Zach Bengtsson | [zbengt.github.io/notebook](https://zbengt.github.io/notebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/zbengt/zbengt.github.io) |
+| Celeste Valdivia | [valeste.github.io/tough-tunicates](https://valeste.github.io/tough-tunicates/) | ![GitHub last commit](https://img.shields.io/github/last-commit/valeste/tough-tunicates) |
+| Grace Crandall | [grace-ac.github.io/notebook](https://grace-ac.github.io/notebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/grace-ac/grace-ac.github.io) |
+| Kathleen Durkin | [shedurkin.github.io/Roberts-LabNotebook](https://shedurkin.github.io/Roberts-LabNotebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/shedurkin/Roberts-LabNotebook) |
+| Ariana Huffmyer | [ahuffmyer.github.io/notebook.html](https://ahuffmyer.github.io/notebook.html) | ![GitHub last commit](https://img.shields.io/github/last-commit/AHuffmyer/ahuffmyer.github.io) |
 | Megan Ewing | [meganewing.github.io/mewing-notebook](https://meganewing.github.io/mewing-notebook/) | ![GitHub last commit](https://img.shields.io/github/last-commit/meganewing/mewing-notebook) |
+| Kate Laboda | Notebook coming soon | |
+
+### Undergraduates (genefish.wordpress.com)
+
+Undergraduates post to the shared [genefish](https://genefish.wordpress.com) notebook. Each link below shows one person's posts.
+
+| Person | Notebook |
+| --- | --- |
+| Jesse Lowe | [genefish/jlowe50bd14a0c15](https://genefish.wordpress.com/author/jlowe50bd14a0c15/) |
+| Hazel Abrahamson | [genefish/hnote22](https://genefish.wordpress.com/author/hnote22/) |
+| Samuel Slutz | [genefish/samuelos1e4f4cd96e](https://genefish.wordpress.com/author/samuelos1e4f4cd96e/) |
+| Christina Zhang | [genefish/qingrz2](https://genefish.wordpress.com/author/qingrz2/) |
+| Maddy Bernstein | [genefish/maddyab](https://genefish.wordpress.com/author/maddyab/) |
+| Sophie Lord | [genefish/soplo27](https://genefish.wordpress.com/author/soplo27/) |
+| Cas Daniel | [genefish/ckdan19](https://genefish.wordpress.com/author/ckdan19/) |
+| Beyer Roberts | [genefish/robertsblr](https://genefish.wordpress.com/author/robertsblr/) |
+| Jake Balzer | [genefish/jbalzer5](https://genefish.wordpress.com/author/jbalzer5/) |
+| GG Foster | [genefish/giselff250455090](https://genefish.wordpress.com/author/giselff250455090/) |
+
+### Past members
+
+Notebooks from former lab members, kept for reference. Links may stop working if an account is removed.
+
+| Person | Notebook |
+| --- | --- |
+| Matt George | [mattgeorgephd.github.io/notebook](https://mattgeorgephd.github.io/notebook/) |
+| Aspen Coyle | [aspencoyle.github.io](https://aspencoyle.github.io) |
+| Olivia Cattau | [ocattau.github.io/notebook-2](https://ocattau.github.io/notebook-2/) |
+| Delaney Lawson | [drlawson.github.io](https://drlawson.github.io) |
+| Larken Root | [larkenr.github.io/labnotebook](https://larkenr.github.io/labnotebook/) |
+| Laura Spencer | [laurahspencer.github.io/LabNotebook](https://laurahspencer.github.io/LabNotebook/) |
+| Yaamini Venkataraman | [yaaminiv.github.io](https://yaaminiv.github.io/) |
+| Shelly Wanamaker | [shellywanamaker.github.io/notebook](https://shellywanamaker.github.io/notebook/) |

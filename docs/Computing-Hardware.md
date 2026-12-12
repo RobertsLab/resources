@@ -85,7 +85,7 @@ You're free to use your own computer for any computing task that you wish. Howev
 
 ### Local Computers
 
-Here is a table of computers we have in the lab that are available for use:
+Here is a table of computers we have in the lab that are available for use. **Raven is the lab's main shared computer** and the one most people use day to day, for interactive analysis and [RStudio Server](raven_RStudio-Server.md) (see also [Conda on Raven](raven_Conda.md)). The other machines are mostly tied to instruments or specific uses, listed under Primary Use.
 
 | Name        | Operating System                       | Location | CPU Cores                       | Memory          | Storage               | Primary Use                              | External Drives |
 |-------------|----------------------------------------|----------|---------------------------------|-----------------|-----------------------|------------------------------------------|-----------------|
@@ -94,7 +94,7 @@ Here is a table of computers we have in the lab that are available for use:
 | woodpecker  | Windows 7 Enterprise (64-bit)          | 209      | 16                              | 64GB            | 2TB                   | Bioanalyzer;NanoDrop;NanoPore;proteomics |                 |
 | swoose      | Ubuntu 16.04.1/Windows 10 Pro (64-bit) | 209      | 24                              | 72GB            | 1.5TB                 | Sam                                      | 8TB             |
 | swan        | Windows 7 Enterprise (64-bit)          | Brinnon  | 24                              | 72GB            | 500GB                 | titrator                                 |                 |
-| raven       | Ubuntu (18.04LTS)                      | 213      | 48                              | 256GB           | 1TB                   |                                          | 2 x 1TB         |
+| raven       | Ubuntu (18.04LTS)                      | 213      | 48                              | 256GB           | 1TB                   | Main shared lab computer; RStudio Server | 2 x 1TB         |
 
 
 A more detailed spreadsheet, including IP addresses is below (Google Sheet). You'll need to request access from Steven or Sam.
