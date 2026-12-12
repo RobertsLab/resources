@@ -16,7 +16,7 @@ If there is anything (e.g. allergies) or any assistance you might need that will
 
 5.  I will always ask Steven or another lab member if I have questions or am unsure about something. I am here to learn, and I will take the initiative to make the most of my time in the lab.
 
-6.  I will keep an online lab notebook that is updated every day I work, following the [Lab Notebooks](Lab-Notebooks.md) guidelines (the current recommendation is Quarto).
+6.  I will keep my online lab notebook on the lab's shared undergraduate notebook, [genefish.wordpress.com](https://genefish.wordpress.com), and update it every day I work, following the [Lab Notebooks](Lab-Notebooks.md) guidelines.
 
 7.  If I am expected in the lab (or have told someone I will be there) and cannot make it, I will let them know as soon as possible.
 

@@ -6,6 +6,8 @@ An online lab notebook is **required** for all lab members. Entries should be or
 
 The current recommendation is Quarto in RStudio.
 
+**Undergraduates** post to the lab's shared notebook at [genefish.wordpress.com](https://genefish.wordpress.com) instead of setting up their own Quarto notebook. Ask Steven for access.
+
 Setup tutorial: [course-fish521 websites lecture](https://sr320.github.io/course-fish521-2023/lectures/week_07/lec_06b_websites.html).
 
 ## Document daily
