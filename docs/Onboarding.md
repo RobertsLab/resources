@@ -2,7 +2,7 @@
 
 Welcome to the [Roberts Lab](https://faculty.washington.edu/sr320) at the [University of Washington](https://www.washington.edu/).
 
-Use this page as your **read order**. Complete required tasks (especially safety paperwork) as you go.
+Use this page as your **read order**. Complete required tasks (especially safety paperwork) as you go. When it is time to leave the lab, use the companion [Offboarding](Offboarding.md) checklist.
 
 ## Day 1 — policies and safety
 
@@ -42,6 +42,7 @@ Hands-on, self-paced tutorials to build core skills. Each tracks your progress a
 -   [Oral Presentations](Oral-Presentations.md)
 -   [External Communication and Funding](External-Communication-and-Funding.md) — conferences, travel awards, fellowships
 -   [How to Grad School (outreach slides)](How-to-Grad-School-Slides.md)
+-   [Offboarding](Offboarding.md): checklist for when you leave the lab (start 2–4 weeks before your last day)
 
 ------------------------------------------------------------------------
 

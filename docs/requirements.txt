@@ -1,3 +1,5 @@
-# Material theme
+# Packages needed to build the Roberts Lab Handbook with MkDocs
 mkdocs-material
+mkdocs-video
+mkdocs-redirects
 mkdocs-git-latest-changes-plugin

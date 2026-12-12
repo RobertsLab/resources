@@ -40,5 +40,3 @@ On a **biweekly** cadence (\~1.5 hours), all members discuss activities since th
 
 -   **Practice presentation meetings** (as needed): Before conferences or symposia, schedule extra time for a practice talk and feedback (e.g. \~1 hour for a 15-minute talk).
 -   **Targeted topic meetings** (as needed): When a subset of the lab agrees a focused session would help.
-
-### 
