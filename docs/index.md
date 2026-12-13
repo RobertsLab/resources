@@ -9,7 +9,7 @@
 
 **Start here:** [Onboarding](Onboarding.md) — phased checklist for new members. Leaving the lab? See [Offboarding](Offboarding.md).
 
-**Policies & agreements:** [Code of Conduct](Code-of-Conduct.md) · [Environment and Expectations](Environment-and-Expectations.md) · [Lab Safety](Lab-Safety.md) · [Undergraduate Contract](Undergraduate-contract.md)
+**Policies & agreements:** [Code of Conduct](Code-of-Conduct.md) · [Environment and Expectations](Environment-and-Expectations.md) · [Lab Safety](Lab-Safety.md) · [Undergraduate Contract](Undergraduate-contract.md) · [Hours, Time Off, and Remote Work](Hours-Time-Off-and-Remote-Work.md) (draft)
 
 **Community and opportunities:** [Community Resources](Community-Resources.md) · [External Communication and Funding](External-Communication-and-Funding.md)
 

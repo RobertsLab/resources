@@ -84,4 +84,4 @@
 
 ---
 
-*Page owner: Sam White · Last reviewed: Review in progress (December 2026) · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*
+*Page owner: Sam White · Last reviewed: December 2026 · Reviewed yearly, see [Keeping the handbook current](Handbook-Maintenance.md)*

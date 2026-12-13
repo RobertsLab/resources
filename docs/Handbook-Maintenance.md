@@ -22,6 +22,7 @@ Policy pages end with a line like this:
 | [Environment and Expectations](Environment-and-Expectations.md) | Steven Roberts |
 | [Lab Safety](Lab-Safety.md) | Sam White |
 | [Undergraduate Contract](Undergraduate-contract.md) | Steven Roberts |
+| [Hours, Time Off, and Remote Work](Hours-Time-Off-and-Remote-Work.md) (draft) | Steven Roberts |
 | [Onboarding](Onboarding.md) | Steven Roberts |
 | [Offboarding](Offboarding.md) | Steven Roberts |
 | [Lab Notebooks](Lab-Notebooks.md) | Steven Roberts |
