@@ -1,0 +1,16 @@
+{
+  "checked": "2027-01-02T10:24:49Z",
+  "hosts": {
+    "gannet": {
+      "detail": "no response within 8s (timed out)",
+      "latency_ms": null,
+      "up": false
+    },
+    "klone": {
+      "detail": "TCP 22 open",
+      "latency_ms": 84,
+      "up": true
+    }
+  },
+  "source": "external"
+}
